@@ -7,8 +7,8 @@
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#EDF0EF",
- "theme_color": "#EDF0EF",
+ "background_color": "#EAF4FD",
+ "theme_color": "#EAF4FD",
  "categories": [
   "weather"
  ],
