@@ -1,4 +1,4 @@
-# nembo 1.2.1
+# nembo 1.3.0
 
 Web app meteo di **nautargo**: previsioni, tempo passato dal 1940, pagella delle previsioni, registro con esportazione Excel e PDF, allerte della Protezione Civile.
 
@@ -20,6 +20,18 @@ Non servono chiavi, account o server: l'app chiama direttamente i servizi aperti
 - Copernicus CAMS tramite Open-Meteo: qualità dell'aria
 - Dipartimento della Protezione Civile (CC BY 4.0): bollettino di criticità nazionale, da GitHub `pcm-dpc`
 - GeoNames (CC BY 4.0) per la ricerca, OpenStreetMap per il nome della posizione
+
+Carattere: Nunito (SIL Open Font License 1.1), incluso nella pagina.
+
+## Novità della 1.3.0
+
+- Il giorno, ora per ora: grafici per temperatura, precipitazioni, probabilità, umidità, vento, UV, qualità dell'aria e pressione, separati (uno sotto l'altro) o uniti (sovrapposti); la scelta resta memorizzata
+- Toccando un'ora sul grafico, i suoi valori compaiono su una riga sola, che resta visibile scorrendo; "Tutti i valori" apre il resto
+- UV e qualità dell'aria anche per i giorni passati, quando il servizio li fornisce
+- Oggi: superato il riepilogo, due righe sottili per Oggi e Domani restano in alto; toccandole si torna in cima
+- Prossime ore e prossimi giorni: legenda di sole icone, con il nome al tocco o al passaggio del mouse
+- Passato: stessa distanza tra tutti i riquadri; Registro con icone in intestazione e tabella che sta nello schermo del telefono
+- Aspetto nuovo: carattere arrotondato, colori del cielo, riepilogo che cambia sfondo con il tempo, tema scuro meno cupo, icona dell'app a colori
 
 ## Novità della 1.2.1
 
