@@ -1,11 +1,11 @@
-# nembo 1.3.0
+# nembo 1.4.0
 
 Web app meteo di **nautargo**: previsioni, tempo passato dal 1940, pagella delle previsioni, registro con esportazione Excel e PDF, allerte della Protezione Civile.
 
 ## Pubblicazione su GitHub Pages
 
 1. Crea il repository `Nembo` (pubblico) sull'account `imo09`.
-2. Carica **tutti** i file di questa cartella nella radice del repository, compresi `.nojekyll`, `sw.js`, `manifest.webmanifest` e la cartella `icons` (le icone devono stare dentro `icons/`, non nella radice).
+2. Carica **tutti** i file di questa cartella nella radice del repository, compresi `.nojekyll`, `sw.js`, `manifest.webmanifest` e le cartelle `icons` e `fonts` (icone e caratteri devono stare nelle loro cartelle, non nella radice).
 3. Settings > Pages > Source: "Deploy from a branch", ramo `main`, cartella `/ (root)`.
 4. Settings > Pages > Custom domain: `nembo.nautargo.com`, poi spunta "Enforce HTTPS" quando diventa disponibile.
 5. Su Aruba, nel DNS di nautargo.com: record **CNAME** `nembo` che punta a `imo09.github.io`.
@@ -21,7 +21,17 @@ Non servono chiavi, account o server: l'app chiama direttamente i servizi aperti
 - Dipartimento della Protezione Civile (CC BY 4.0): bollettino di criticità nazionale, da GitHub `pcm-dpc`
 - GeoNames (CC BY 4.0) per la ricerca, OpenStreetMap per il nome della posizione
 
-Carattere: Nunito (SIL Open Font License 1.1), incluso nella pagina.
+Caratteri (SIL Open Font License 1.1): Nunito, incluso nella pagina; Alegreya e Alegreya Sans, Jost, Chakra Petch nella cartella `fonts`, con la licenza.
+
+## Novità della 1.4.0
+
+- Passato, Giorno: anche Oggi, con le sole ore già trascorse
+- Il giorno, riorganizzato in riquadri: icona e valori principali, ora per ora, dati del giorno (con lo scarto dalla media), confronto con la previsione di 24 ore prima
+- Meno scorrimento: scelta dei dati dei grafici chiusa dietro "Dati", scelte rapide su una riga che scorre di lato, grafici più bassi, attendibilità come icona accanto al riassunto
+- "Ricostruito, non misurato": nei giorni passati è indicato che i valori sono una ricostruzione, con la spiegazione nella "i"
+- Allerta, attenzione e media: il pulsante aperto appare acceso e premuto, senza contorni attorno
+- Quattro temi, ognuno chiaro e scuro: Cielo, Carta nautica, Manifesto, Strumento, con carattere, icone e grafica propri
+- Contrasto verificato in tutti i temi: almeno 4,5:1 per i testi, 3:1 per linee e icone
 
 ## Novità della 1.3.0
 
