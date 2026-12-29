@@ -103,13 +103,14 @@ svg{display:block;flex:none}
 .rc-side small{font-size:13px;font-weight:600;color:var(--ink2)}
 .rc-side b{font-size:36px;font-weight:700;line-height:1;letter-spacing:-.03em}
 .rc-l{font-size:19px;font-weight:800;color:var(--ink)}
-.rc-st{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 12px;font-size:14px;font-weight:600;color:var(--ink2);font-variant-numeric:tabular-nums}
+.rc-st{display:flex;flex-wrap:nowrap;justify-content:center;gap:4px 11px;max-width:100%;font-size:14px;font-weight:600;color:var(--ink2);font-variant-numeric:tabular-nums}
 .rc-st span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}.rc-st .ui{color:var(--ink3)}
 .rc-more{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:var(--acc);margin-top:2px}
 .say{font-size:25px;line-height:1.2;font-weight:800;letter-spacing:-.01em;margin-top:18px;text-wrap:balance}
 .say2{font-size:16px;color:var(--ink2);margin-top:8px;text-wrap:pretty}
-.tom{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;width:100%;margin-top:14px;padding:12px 14px 12px 16px;border:0;border-radius:calc(20px*var(--rk));background:var(--card);box-shadow:var(--shadow);font-size:14px;color:var(--ink2);text-align:left;font-variant-numeric:tabular-nums}
-.tom b{font-weight:700;color:var(--ink)}.tom span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.tom{display:flex;flex-wrap:nowrap;align-items:center;gap:6px 11px;width:100%;margin-top:14px;padding:12px 14px 12px 16px;border:0;border-radius:calc(20px*var(--rk));background:var(--card);box-shadow:var(--shadow);font-size:14px;color:var(--ink2);text-align:left;font-variant-numeric:tabular-nums}
+.tom b{font-weight:700;color:var(--ink)}.tom span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;flex:none}
+.tom .tq{flex:0 1 auto;min-width:0}.tom .tq svg{flex:none}.tom .tq i{font-style:normal;min-width:0;overflow:hidden;text-overflow:ellipsis}
 .tom{position:relative;padding-right:36px}.tom>.ui{position:absolute;right:14px;top:50%;margin-top:-8px;color:var(--ink3)}.tom span .ui{color:var(--acc)}
 .tom:active{background:var(--card2)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
@@ -200,9 +201,6 @@ button.chip.on{background:var(--acc);border-color:var(--acc);color:var(--on-acc)
 .dg-l span{position:sticky;left:42px;display:inline-block;padding:7px 10px 0;font-size:12px;font-weight:700;color:var(--ink);white-space:nowrap}
 .dg-c{display:flex;padding:0 3px}
 .hc{flex:0 0 48px;display:flex;flex-direction:column;align-items:center;border-radius:calc(12px*var(--rk))}
-.hc.on,.dc.on{background:var(--card2)}
-.hc.on .c-h{color:var(--ink);font-weight:700}
-.hc.on .bar,.dc.on .bar{background:var(--line)}
 .dc{flex:1 0 50px;display:flex;flex-direction:column;align-items:center;padding:8px 0;border:0;border-left:1px solid var(--line);background:none}
 .lg+.dc{border-left:0}
 .c-dn{height:38px;flex-direction:column;gap:0;color:var(--ink)}
@@ -269,7 +267,7 @@ button.chip.on{background:var(--acc);border-color:var(--acc);color:var(--on-acc)
 .cfi{flex:none;align-self:flex-start;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-width:46px;min-height:44px;margin:-4px -6px -4px 0;padding:2px 4px;border:0;border-radius:calc(12px*var(--rk));background:none;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
 .cfi:active{background:var(--card2)}
 .stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:8px;margin-top:12px;font-variant-numeric:tabular-nums}
-.stats div{display:flex;flex-direction:column;gap:1px}.stats b{font-size:17px;font-weight:800;white-space:nowrap}.stats span{font-size:12px;color:var(--ink3)}
+.stats div{display:flex;flex-direction:column;gap:1px}.stats b{display:flex;align-items:center;gap:5px;font-size:17px;font-weight:800;white-space:nowrap}.stats b .ui{flex:none;color:var(--acc)}.stats span{font-size:12px;color:var(--ink3)}
 .kv.k3{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px}.kv.k3 span{gap:4px;white-space:nowrap}.kv.k3 b{font-size:15px;white-space:nowrap}
 .read .kv.k3{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (min-width:700px){.app-1 .read .kv.k3,.sh .read .kv.k3{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -421,7 +419,11 @@ tr.wet td:nth-child(4){color:var(--rain);font-weight:700}
 .gd dl{margin:0}.gd dt{font-size:15px;font-weight:700;margin-top:12px}.gd dt:first-child{margin-top:0}
 .gd dd{margin:3px 0 0;font-size:14px;line-height:1.5;color:var(--ink2)}
 
-@media (max-width:379px){.rc-t{font-size:68px}.rc-main{gap:10px}.rc-side{padding-left:10px}.rc-side b{font-size:32px}.say{font-size:23px}}
+.startm{margin-top:22px}.startm .lbl{display:flex;align-items:center;gap:6px;margin-bottom:10px}.startm .lbl .ui{color:var(--acc)}.startm .p{font-size:13px;color:var(--ink3);line-height:1.45;margin-top:8px}
+@media (max-width:479px){.tom .tq{flex:none}.tom .tq i{display:none}}
+@media (max-width:359px){.tom .tc{display:none}}
+@media (max-width:429px){.tom{gap:6px 8px;padding-left:13px;padding-right:32px;font-size:13.5px}.tom>.ui{right:11px}.tom span{gap:3px}}
+@media (max-width:379px){.rc-st{gap:4px 7px;font-size:13px}.rc-st span{gap:3px}.tom{font-size:13px}.stats b{gap:4px}.rc-t{font-size:68px}.rc-main{gap:10px}.rc-side{padding-left:10px}.rc-side b{font-size:32px}.say{font-size:23px}}
 
 /* tablet e telefono in orizzontale */
 @media (min-width:700px){
@@ -581,7 +583,6 @@ tr.wet td:nth-child(4){color:var(--rain);font-weight:700}
 .dl-lo{fill:none;stroke:var(--rain);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
 .dl-pt{stroke:var(--card);stroke-width:2}.dl-pt.hi{fill:var(--brass)}.dl-pt.lo{fill:var(--rain)}
 .dl-v{font:600 12px var(--font);text-anchor:middle;paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}.dl-v.hi{fill:var(--ink)}.dl-v.lo{fill:var(--ink3);font-weight:500}
-.dc.on .dl-v{stroke:var(--card2)}
 .lg .c-rng{position:relative}
 .lg .c-rng .ui{position:absolute;top:0;left:50%;margin-left:-7px}
 .lg .c-rng .gl{position:absolute;left:0;right:0;text-align:center;font-size:10px;font-weight:600;color:var(--ink3);transform:translateY(-50%)}
@@ -779,7 +780,7 @@ html[data-style="nautica"] body{background-image:linear-gradient(var(--grat) 1px
 (function () {
 'use strict';
 /* ---------- utilità ---------- */
-var VERSION = '1.4.0';
+var VERSION = '1.5.0';
 var GIORNI = ['domenica', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato'];
 var GIORNI3 = ['dom', 'lun', 'mar', 'mer', 'gio', 'ven', 'sab'];
 var MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
@@ -1762,7 +1763,7 @@ var INFO = {
   pagella: { t: 'Pagella', w: 'Confronta la previsione fatta 24 ore prima con com\'è andata.', c: 'Dice quanto fidarsi delle previsioni per questo luogo: alcune zone (montagna, coste) sono più difficili.', r: 'Un giorno conta come piovoso da 1 mm in su. Presa: pioggia sì o no indovinata e quantità vicina. Sovrastimata o sottostimata: è piovuto come previsto, ma in quantità diversa. La pioggia "caduta" è la ricostruzione dei modelli, non un pluviometro.' },
   gpioggia: { t: 'Giorno di pioggia', w: 'Un giorno in cui la pioggia raggiunge la soglia scelta nel riquadro.', c: 'Cambiando la soglia cambia il conteggio: con 0,2 mm conti anche le giornate con due gocce, con 10 mm solo quelle davvero bagnate.', r: 'Nelle statistiche climatiche si usa 1 mm.' },
   registro: { t: 'Registro', w: 'Elenco giorno per giorno di minima, massima, pioggia e raffica massima in un periodo a scelta, fino a un anno, dal 1940. Tocca un\'icona dell\'intestazione per leggerne il nome.', c: 'Il file per Excel è un CSV con punto e virgola e virgola decimale: si apre direttamente in Excel italiano. Il PDF passa dalla stampa: scegli "Salva come PDF".', r: 'Ultimi tre mesi dai modelli meteo, prima dalla rianalisi ERA5.' },
-  luoghi: { t: 'I tuoi luoghi', w: 'L\'elenco dei luoghi salvati su questo dispositivo.', c: 'Tocca un luogo per aprirlo. La stella segna quello che si apre all\'avvio. Su tablet e computer il pulsante a due colonne li affianca, fino a 3.', r: 'Con "Modifica" li riordini o li elimini.' },
+  luoghi: { t: 'I tuoi luoghi', w: 'L\'elenco dei luoghi salvati su questo dispositivo.', c: 'Tocca un luogo per aprirlo. La stella segna quello che si apre all\'avvio; con "All\'avvio apri: La mia posizione" si apre invece il punto in cui ti trovi, cercato di nuovo a ogni apertura. Su tablet e computer il pulsante a due colonne li affianca, fino a 3.', r: 'Con "Modifica" li riordini o li elimini.' },
   dati: { t: 'I tuoi dati', w: 'Luoghi e impostazioni restano su questo dispositivo.', c: 'Nessun account, nessuna pubblicità, nessun tracciamento. Esporta un file per portarli su un altro dispositivo.', r: 'Le richieste meteo partono dal dispositivo verso i servizi aperti indicati nelle Fonti.' },
   quota: { t: 'Punto di calcolo', w: 'Coordinate, quota e fuso orario del punto della griglia usato per il luogo.', c: 'La quota del modello può differire da quella reale, soprattutto in montagna: conta per temperatura e neve.', r: 'In media la temperatura cala di 6,5° ogni 1000 m.' }
 };
@@ -2037,7 +2038,7 @@ function tomRow(tom, date, cf) {
   if (!tom || !isNum(tom.tmin)) return '';
   var icn = sumIcon(tom), q = tom.dry ? tom.text : tom.breve;
   var say = 'Domani: ' + tom.text + ', da ' + tTxt(tom.tmin) + ' a ' + tTxt(tom.tmax) + (isNum(cf) ? ', attendibilità ' + cf + '%' : '') + '. Apri il dettaglio';
-  return `<button class="tom" data-a="day" data-date="${date}" aria-label="${esc(say)}"><b>Domani</b><span class="anim">${esc(q)}${wxIcon(icn, 22)}</span>${tom.total >= 0.1 ? `<span>${ic('ampolla', 17)}${mmTxt(tom.total)} mm</span>` : ''}<span>${ic('termometro', 17)}${tRange(tom.tmin, tom.tmax)}</span>${isNum(cf) ? `<span class="cf${cfK(cf)}">${ic('attend', 16)}${cf}%</span>` : ''}${ic('dx', 16)}</button>`;
+  return `<button class="tom" data-a="day" data-date="${date}" aria-label="${esc(say)}"><b>Domani</b><span class="tq anim">${wxIcon(icn, 22)}<i>${esc(q)}</i></span>${tom.total >= 0.1 ? `<span>${ic('ampolla', 17)}${mmTxt(tom.total)} mm</span>` : ''}<span>${ic('termometro', 17)}${tRange(tom.tmin, tom.tmax)}</span>${isNum(cf) ? `<span class="tc cf${cfK(cf)}">${ic('attend', 16)}${cf}%</span>` : ''}${ic('dx', 16)}</button>`;
 }
 
 /* Celle delle strisce */
@@ -2067,7 +2068,7 @@ function hoursHTML(p, H, i0, today) {
   function col(c) {
     var i = c.i, h = hourOf(H.time[i]), w = wx(H.code[i], H.day[i]), pv = H.p[i];
     var say = 'Ore ' + h + ': ' + w.label + ', ' + tTxt(H.t[i]) + (isNum(pv) && pv >= 0.1 ? ', pioggia ' + mmTxt(pv) + ' millimetri' : '') + (isNum(H.w[i]) ? ', vento ' + wTxt(H.w[i]) + ' da ' + dirTxt(H.wd[i]) : '') + (isNum(H.rh[i]) ? ', umidità ' + Math.round(H.rh[i]) + '%' : '');
-    return `<div class="hc${i === i0 ? ' on' : ''}" role="listitem" aria-label="${esc(say)}"><span class="c c-h">${i === i0 ? 'ora' : pad(h)}</span><span class="c c-ic${i === i0 ? ' anim' : ''}">${wxIcon(w.icon, 24)}</span><span class="c c-t">${tTxt(H.t[i])}</span>${mmCell(pv, pmax)}${ppCell(H.pp[i])}<span class="c c-w">${arrow(H.wd[i], 13)}${isNum(H.w[i]) ? Math.round(wVal(H.w[i])) : '-'}</span>${rhCell(H.rh[i])}${hasUv ? uvCell(H.uv[i]) : ''}${hasAq ? aqCell(c.aq && c.aq.aqi) : ''}${hasCf ? cfCell(confH(f, i)) : ''}</div>`;
+    return `<div class="hc" role="listitem" aria-label="${esc(say)}"><span class="c c-h">${i === i0 ? 'ora' : pad(h)}</span><span class="c c-ic">${wxIcon(w.icon, 24)}</span><span class="c c-t">${tTxt(H.t[i])}</span>${mmCell(pv, pmax)}${ppCell(H.pp[i])}<span class="c c-w">${arrow(H.wd[i], 13)}${isNum(H.w[i]) ? Math.round(wVal(H.w[i])) : '-'}</span>${rhCell(H.rh[i])}${hasUv ? uvCell(H.uv[i]) : ''}${hasAq ? aqCell(c.aq && c.aq.aqi) : ''}${hasCf ? cfCell(confH(f, i)) : ''}</div>`;
   }
   function lab(g) { var rel = relDay(g.date, today); return rel ? cap(rel) + (g.cells.length >= 4 ? ', ' + fmtDay(g.date, 'corto') : '') : cap(fmtDay(g.date, 'corto')); }
   var lg = `<div class="lg">${lgCell('c-h', 'orologio', 'Ora')}${lgCell('c-ic', 'nuvola', 'Cielo')}${lgCell('c-t', 'termometro', 'Temperatura, °' + UNITS.temp)}${lgCell('c-mm', 'ampolla', 'Precipitazioni, mm')}${lgCell('c-pp', 'ombrello', 'Probabilità di pioggia, %')}${lgCell('c-w', 'vento', 'Vento, ' + wUnit())}${lgCell('c-rh', 'goccia', 'Umidità, %')}${hasUv ? lgCell('c-uv', 'oggi', 'Indice UV') : ''}${hasAq ? lgCell('c-aq', 'foglia', 'Qualità dell\'aria, indice europeo') : ''}${hasCf ? lgCell('c-cf', 'attend', 'Attendibilità, %') : ''}</div>`;
@@ -2111,7 +2112,7 @@ function daysHTML(p, D, j0, today, H) {
     var date = D.time[j], a = D.temperature_2m_min[j], b = D.temperature_2m_max[j], pr = D.precipitation_sum[j], pp = D.precipitation_probability_max && D.precipitation_probability_max[j], g = D.wind_gusts_10m_max && D.wind_gusts_10m_max[j];
     var w = wx(D.weather_code[j], 1), rel = relDay(date, today), dt = dUTC(date), cf = confD(f, date), rh = dayRH(H, date);
     var say = `${fmtDay(date)}: ${w.label}, ${isNum(pr) && pr >= 0.1 ? 'pioggia ' + mmTxt(pr) + ' millimetri, ' : ''}da ${tTxt(a)} a ${tTxt(b)}${isNum(cf) ? ', attendibilità ' + cf + '%' : ''}. Apri il dettaglio`;
-    return `<button class="dc${rel === 'oggi' ? ' on' : ''}" data-a="day" data-date="${date}" aria-label="${esc(say)}"><span class="c c-dn"><b>${rel === 'oggi' ? 'Oggi' : cap(GIORNI3[dt.getUTCDay()])}</b><small>${dt.getUTCDate()}${dt.getUTCDate() === 1 || rel === 'oggi' ? ' ' + MESI3[dt.getUTCMonth()] : ''}</small></span><span class="c c-ic">${wxIcon(w.icon, 26)}</span><span class="c c-rng"></span>${mmCell(pr, pmax)}${ppCell(pp)}<span class="c c-w">${isNum(g) ? Math.round(wVal(g)) : '-'}</span>${rhCell(rh)}${hasUv ? uvCell(D.uv_index_max[j]) : ''}${hasAq ? aqCell(aqDay(p, date)) : ''}${hasCf ? cfCell(cf) : ''}</button>`;
+    return `<button class="dc" data-a="day" data-date="${date}" aria-label="${esc(say)}"><span class="c c-dn"><b>${rel === 'oggi' ? 'Oggi' : cap(GIORNI3[dt.getUTCDay()])}</b><small>${dt.getUTCDate()}${dt.getUTCDate() === 1 || rel === 'oggi' ? ' ' + MESI3[dt.getUTCMonth()] : ''}</small></span><span class="c c-ic">${wxIcon(w.icon, 26)}</span><span class="c c-rng"></span>${mmCell(pr, pmax)}${ppCell(pp)}<span class="c c-w">${isNum(g) ? Math.round(wVal(g)) : '-'}</span>${rhCell(rh)}${hasUv ? uvCell(D.uv_index_max[j]) : ''}${hasAq ? aqCell(aqDay(p, date)) : ''}${hasCf ? cfCell(cf) : ''}</button>`;
   }
   var lg = `<div class="lg d">${lgCell('c-dn', 'calendario', 'Giorno')}${lgCell('c-ic', 'nuvola', 'Cielo')}${ico('c c-rng', 'Temperature massime (linea in alto) e minime (in basso), °' + UNITS.temp, ic('termometro', 14) + gl)}${lgCell('c-mm', 'ampolla', 'Precipitazioni, mm')}${lgCell('c-pp', 'ombrello', 'Probabilità di pioggia, %')}${lgCell('c-w', 'vento', 'Raffica massima, ' + wUnit())}${lgCell('c-rh', 'goccia', 'Umidità media, %')}${hasUv ? lgCell('c-uv', 'oggi', 'Indice UV massimo') : ''}${hasAq ? lgCell('c-aq', 'foglia', 'Qualità dell\'aria, indice europeo') : ''}${hasCf ? lgCell('c-cf', 'attend', 'Attendibilità, %') : ''}</div>`;
   return `<div class="strip" data-keep="d-${esc(p.id)}">${lg}<div class="dwrap" style="--dw:${DW}px">${js.map(col).join('')}${svg}</div></div>`;
@@ -2386,7 +2387,7 @@ function dayView(p, date, sofar) {
   var inSheet = !!(V.sheet && V.sheet.indexOf('g-') === 0), cid = p.id + '|' + date + (inSheet ? '|s' : '') + (sofar ? '|f' : '');
   return `<div class="dv" data-date="${date}" data-cid="${esc(cid)}">
     <section class="blk"><div class="dv-top"><span class="dv-ic">${wxIcon(icn, 48)}</span><div class="dv-tx"><p class="dv-say">${esc(say)}</p>${past ? `<p class="dv-src">${src}${ib('fonte')}</p>` : ''}</div>${isNum(cf) ? `<button class="cfi cf${cfK(cf)}" data-a="info" data-i="attend" data-v="${cf}" aria-label="Attendibilità ${cf}%, ${CFC[cfK(cf)]}. Che cosa significa">${ic('attend', 24)}${cf}%</button>` : ''}</div>
-    <div class="stats"><div><b>${tTxt(sum.tmin)} / ${tTxt(sum.tmax)}</b><span>min / max</span></div><div><b>${isNum(tot) ? mmTxt(tot) + ' mm' : '-'}</b><span>${sofar ? 'pioggia finora' : past ? 'pioggia caduta' : 'pioggia prevista'}</span></div><div><b>${wTxt(gust)}</b><span>raffica massima</span></div></div>${alHTML}</section>
+    <div class="stats"><div><b>${ic('termometro', 17)}${tTxt(sum.tmin)} / ${tTxt(sum.tmax)}</b><span>min / max</span></div><div><b>${ic('ampolla', 17)}${isNum(tot) ? mmTxt(tot) + ' mm' : '-'}</b><span>${sofar ? 'pioggia finora' : past ? 'pioggia caduta' : 'pioggia prevista'}</span></div><div><b>${ic('vento', 17)}${wTxt(gust)}</b><span>raffica massima</span></div></div>${alHTML}</section>
     <section class="blk cw">${chartBar(H, s, e)}
     <div class="rcp${serOn(H, s, e).length > 6 ? ' many' : ''}" data-keep="r-${esc(cid)}" role="group" aria-label="Valori dell'ora scelta">${recapHTML(H, s, e, s + k)}</div>
     <div class="chart" data-cw="${inSheet ? 's' : 'p'}">${chartSVG(H, s, e, nowK, k, cid, { past: past, p: p, w: chartWidth(inSheet), last: last })}</div>
@@ -2548,7 +2549,15 @@ function listHTML() {
       : 'Affianca da 2 a 3 luoghi con il pulsante a due colonne.'}</span>${names.length >= 2 ? `<button class="btn sm" data-a="cmpgo">${S.cmpOn ? 'Apri' : 'Apri affiancati'}</button>${S.cmpOn ? '<button class="btn ghost sm" data-a="cmpoff">Sciogli</button>' : ''}` : ''}</div>`;
   }
   return `<div class="h-row"><h2 class="h">${ic('pin', 20)}I tuoi luoghi${ib('luoghi')}</h2>${S.places.length ? `<button class="link" data-a="edit">${V.edit ? 'Fine' : 'Modifica'}</button>` : ''}</div>
-    ${bar}<div class="places">${rows}</div>`;
+    ${bar}<div class="places">${rows}</div>${startHTML()}`;
+}
+/* Quale luogo si apre all'avvio: quello con la stella, oppure la posizione, cercata di nuovo a ogni apertura */
+function startHTML() {
+  if (!S.places.length) return '';
+  var geo = S.set.start === 'geo', d = byId(defId());
+  if (d && d.here) d = null;
+  return `<div class="startm"><h3 class="lbl">${ic('stella', 18)}All'avvio apri</h3>${segSet('start', [['def', 'Luogo preferito'], ['geo', 'La mia posizione']])}
+    <p class="p">${geo ? 'La posizione viene cercata di nuovo a ogni apertura. Se non è disponibile resta l\'ultima trovata.' : 'Si apre sempre il luogo con la stella' + (d ? ', ' + esc(d.name) : '') + '.'}${S.cmpOn ? ' Finché il gruppo affiancato è fissato, si apre quello.' : ''}</p></div>`;
 }
 function viewWelcome() {
   return `<div class="welcome"><div class="w-logo">${logoMark(96)}</div>${wordmark(34)}
@@ -2614,7 +2623,7 @@ function sheetGuida() {
 var S = (function () {
   var s = store.get('nembo.s');
   if (!s || !Array.isArray(s.places)) s = { places: [], sel: null, set: {} };
-  s.set = { style: s.set && /^(nautica|manifesto|strumento)$/.test(s.set.style) ? s.set.style : 'cielo', theme: s.set && s.set.theme || 'auto', temp: s.set && s.set.temp || 'C', wind: s.set && s.set.wind || 'kmh', splash: s.set && s.set.splash === 'off' ? 'off' : 'on' };
+  s.set = { style: s.set && /^(nautica|manifesto|strumento)$/.test(s.set.style) ? s.set.style : 'cielo', theme: s.set && s.set.theme || 'auto', temp: s.set && s.set.temp || 'C', wind: s.set && s.set.wind || 'kmh', splash: s.set && s.set.splash === 'off' ? 'off' : 'on', start: s.set && s.set.start === 'geo' ? 'geo' : 'def' };
   /* def: il luogo che si apre all'avvio. cmp: il gruppo di luoghi affiancati (fino a 3). cmpOn: gruppo aperto */
   s.cmp = Array.isArray(s.cmp) ? s.cmp.filter(function (id) { return s.places.some(function (p) { return p.id === id; }); }).slice(0, 3) : [];
   s.cmpOn = !!s.cmpOn && s.cmp.length >= 2;
@@ -2631,7 +2640,7 @@ function $(s) { return document.querySelector(s); }
 function save() { store.set('nembo.s', S); }
 function byId(id) { for (var i = 0; i < S.places.length; i++) if (S.places[i].id === id) return S.places[i]; return null; }
 function place() { return byId(S.sel) || S.places[0] || null; }
-function defId() { return byId(S.def) ? S.def : (S.places[0] ? S.places[0].id : null); }
+function defId() { if (byId(S.def)) return S.def; var a = S.places.filter(function (p) { return !p.here; })[0] || S.places[0]; return a ? a.id : null; }
 /* Quanti luoghi stanno affiancati: uno sul telefono in verticale, due su tablet e telefono in orizzontale, tre sul computer */
 function maxCols() { var w = window.innerWidth || 0; return w >= 1020 ? 3 : w >= 660 ? 2 : 1; }
 function cmpPlaces() {
@@ -2746,23 +2755,42 @@ function addPlace(r) {
   V.q = ''; V.results = null; V.edit = false;
   setTab('oggi'); refreshVisible();
 }
-function useHere() {
-  if (!navigator.geolocation) { toast('Questo browser non offre la posizione.'); return; }
-  V.geoBusy = true; render();
+function kmBetween(a, b, c, d) { var dy = (c - a) * 111.2, dx = (d - b) * 111.2 * Math.cos((a + c) / 2 * Math.PI / 180); return Math.sqrt(dx * dx + dy * dy); }
+/* La posizione. how: 'tap' dal pulsante (apre Oggi), 'set' dalla scelta "All'avvio apri" (resta in Luoghi), 'auto' all'avvio o al ritorno nell'app (in silenzio; pick: apre il luogo trovato) */
+function locate(how, pick) {
+  var auto = how === 'auto';
+  if (!navigator.geolocation) { if (!auto) toast('Questo browser non offre la posizione.'); if (how === 'set') { S.set.start = 'def'; save(); render(); } return; }
+  if (M.geoBusy) return;
+  M.geoBusy = true; M.geoAt = Date.now();
+  var sel0 = S.sel;
+  if (!auto) { V.geoBusy = true; render(); }
   navigator.geolocation.getCurrentPosition(function (pos) {
-    var lat = pos.coords.latitude, lon = pos.coords.longitude;
-    S.places = S.places.filter(function (p) { return !p.here; });
-    var p = { id: 'qui', name: 'La mia posizione', admin: '', country: '', cc: '', lat: lat, lon: lon, here: true };
-    S.places.unshift(p); S.sel = p.id; S.cmpOn = false; save();
-    forget('qui');
-    V.geoBusy = false; V.q = ''; V.results = null;
-    setTab('oggi'); refreshVisible(true);
-    reverseName(lat, lon).then(function (n) { if (n.name) { p.name = n.name; p.admin = n.admin; p.country = n.country; p.cc = n.cc; save(); render(); ensureDpc(); } }, function () {});
+    var lat = pos.coords.latitude, lon = pos.coords.longitude, p = byId('qui');
+    /* in automatico, se non ci si è spostati di almeno un chilometro restano luogo e dati già scaricati */
+    var moved = !auto || !p || kmBetween(p.lat, p.lon, lat, lon) > 1;
+    if (moved) {
+      var fresh = { id: 'qui', name: 'La mia posizione', admin: '', country: '', cc: '', lat: lat, lon: lon, here: true };
+      if (p && auto) { Object.keys(p).forEach(function (k) { delete p[k]; }); Object.keys(fresh).forEach(function (k) { p[k] = fresh[k]; }); }
+      else { S.places = S.places.filter(function (x) { return !x.here; }); p = fresh; S.places.unshift(p); }
+      forget('qui');
+    }
+    if (how === 'tap' || (pick && S.sel === sel0 && !S.cmpOn)) { S.sel = p.id; if (how === 'tap') S.cmpOn = false; }
+    save();
+    M.geoBusy = false; V.geoBusy = false;
+    if (how === 'tap') { V.q = ''; V.results = null; setTab('oggi'); refreshVisible(true); }
+    else { render(); refreshVisible(moved && shown().indexOf(p) >= 0); }
+    if (moved) reverseName(lat, lon).then(function (n) { if (n.name) { p.name = n.name; p.admin = n.admin; p.country = n.country; p.cc = n.cc; save(); render(); ensureDpc(); } }, function () {});
   }, function (e) {
-    V.geoBusy = false; render();
-    toast(e && e.code === 1 ? 'Posizione non autorizzata. Puoi cercare la località per nome.' : 'Non riesco a trovare la posizione. Riprova o cerca per nome.');
-  }, { timeout: 15000, maximumAge: 10 * 6e4 });
+    M.geoBusy = false; V.geoBusy = false;
+    var denied = e && e.code === 1;
+    if (how === 'set') { S.set.start = 'def'; save(); }
+    render();
+    if (how === 'tap') toast(denied ? 'Posizione non autorizzata. Puoi cercare la località per nome.' : 'Non riesco a trovare la posizione. Riprova o cerca per nome.');
+    else if (how === 'set') toast(denied ? 'Posizione non autorizzata: all\'avvio resta il luogo preferito.' : 'Non riesco a trovare la posizione: all\'avvio resta il luogo preferito.');
+    else if (pick) toast(byId('qui') ? 'Posizione non aggiornata: vedi l\'ultima trovata.' : 'Posizione non disponibile.');
+  }, { timeout: 15000, maximumAge: auto ? 5 * 6e4 : 10 * 6e4 });
 }
+function useHere() { locate('tap'); }
 function forget(id) { delete M.fc[id]; delete M.norm[id]; delete M.air[id]; store.del('nembo.fc.' + id); store.del('nembo.nm.' + id); }
 var searchSeq = 0;
 function doSearch() {
@@ -2808,7 +2836,7 @@ function render() {
   var p = place(), app = $('#app'), keep = {};
   if (hint.el) hint(null);
   [].forEach.call(document.querySelectorAll('[data-keep]'), function (el) { keep[el.getAttribute('data-keep')] = el.scrollLeft; });
-  var focusId = document.activeElement && document.activeElement.id;
+  var focusId = document.activeElement && document.activeElement.id, back = focusKeep();
   M.charts = {};
   if (!p) {
     app.className = 'welcome-on';
@@ -2845,6 +2873,7 @@ function render() {
   fitCharts(); paintMini();
   Object.keys(keep).forEach(function (k) { [].forEach.call(document.querySelectorAll('[data-keep]'), function (el) { if (el.getAttribute('data-keep') === k) el.scrollLeft = keep[k]; }); });
   if (focusId && focusId !== 'q') { var f = document.getElementById(focusId); if (f && f !== document.activeElement) try { f.focus({ preventScroll: true }); } catch (e) {} }
+  back();
 }
 function paintSheet(p) {
   var sh = $('#sheet'), html = '';
@@ -2856,10 +2885,38 @@ function paintSheet(p) {
     var what = rel === 0 ? 'Oggi, ora per ora' : rel > 0 ? 'Previsione' : "Com'è andata";
     html = sheetWrap(cap(fmtDay(date, Math.abs(rel) > 200 ? 'anno' : undefined)), sp.name + ' - ' + what, dayView(sp, date), false, sp.id);
   }
-  var was = !sh.hidden, sc = was && $('#sheet .sh-body') ? $('#sheet .sh-body').scrollTop : 0;
+  /* se il foglio aperto è lo stesso, si cambia solo il contenuto: niente animazione d'ingresso a ogni tocco */
+  var was = !sh.hidden, cur = sh.querySelector('.sh'), same = !!html && was && !!cur && paintSheet.id === V.sheet + '|' + (V.sheetP || '');
+  paintSheet.id = html ? V.sheet + '|' + (V.sheetP || '') : null;
+  if (same) {
+    var t = document.createElement('div'); t.innerHTML = html;
+    ['.sh-top', '.sh-body'].forEach(function (q) { var a = cur.querySelector(q), b = t.querySelector(q); if (a && b && a.innerHTML !== b.innerHTML) { var y = a.scrollTop; a.innerHTML = b.innerHTML; a.scrollTop = y; } });
+    return;
+  }
   sh.innerHTML = html; sh.hidden = !html;
   document.documentElement.classList.toggle('locked', !!html);
-  if (html && was && $('#sheet .sh-body')) $('#sheet .sh-body').scrollTop = sc;
+}
+/* L'elemento attivo viene ridisegnato: dopo, il fuoco torna sul suo gemello */
+var SIG = ['data-a', 'data-k', 'data-v', 'data-d', 'data-s', 'data-m', 'data-n', 'data-id', 'data-date', 'data-tab'];
+function focusKeep() {
+  var el = document.activeElement, root = el && el.closest && el.closest('#sheet,#main,#top,#nav');
+  if (!root || !el.getAttribute('data-a')) return function () {};
+  var q = SIG.map(function (a) { var v = el.getAttribute(a); return v == null ? '' : '[' + a + '="' + v.replace(/["\\]/g, '\\$&') + '"]'; }).join('');
+  return function () {
+    if (document.activeElement && document.activeElement !== document.body) return;
+    var f = root.querySelector(q); if (f) try { f.focus({ preventScroll: true }); } catch (e) {}
+  };
+}
+/* Con il foglio di un giorno aperto si ridisegna solo quello: la pagina sotto non cambia */
+function redraw() {
+  var p = place();
+  if (!p || !V.sheet || V.sheet.indexOf('g-') !== 0) { render(); return; }
+  if (hint.el) hint(null);
+  var keep = {}, back = focusKeep();
+  [].forEach.call(document.querySelectorAll('#sheet [data-keep]'), function (el) { keep[el.getAttribute('data-keep')] = el.scrollLeft; });
+  paintSheet(p);
+  [].forEach.call(document.querySelectorAll('#sheet [data-keep]'), function (el) { var k = el.getAttribute('data-keep'); if (k in keep) el.scrollLeft = keep[k]; });
+  back(); fitCharts();
 }
 function sheetWrap(title, sub, body, back, pid) {
   return `<div class="sh-back" data-a="close"></div><div class="sh" role="dialog" aria-modal="true" aria-label="${esc(title)}"${pid ? ` data-pid="${esc(pid)}"` : ''}><div class="sh-top"><div>${back ? `<button class="bk" data-a="close">${ic('sx', 16)}Indietro</button>` : ''}<h2>${esc(title)}</h2>${sub ? `<p>${esc(sub)}</p>` : ''}</div><button class="rb sh-x" data-a="close" aria-label="Chiudi">${ic('chiudi', 22)}</button></div><div class="sh-body">${body}</div></div>`;
@@ -2946,6 +3003,7 @@ function importFile(file) {
         S.places.push({ id: String(p.id), name: String(p.name), admin: String(p.admin || ''), country: String(p.country || ''), cc: String(p.cc || ''), lat: +p.lat, lon: +p.lon }); n++;
       });
       if (j.set) ['style', 'theme', 'temp', 'wind', 'splash'].forEach(function (k) { if (typeof j.set[k] === 'string') S.set[k] = j.set[k]; });
+      if (j.set && /^(def|geo)$/.test(j.set.start)) S.set.start = j.set.start;
       if (typeof j.def === 'string' && byId(j.def)) S.def = j.def;
       if (!S.sel && S.places[0]) S.sel = S.places[0].id;
       save(); applySettings(); render(); refreshVisible();
@@ -2965,14 +3023,14 @@ var ACT = {
   refresh: function () { refreshVisible(true); },
   top: function () { window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); },
   hint: function (el) { if (hint.el === el && hint.tap) hint(null); else { hint(el); hint.tap = true; } },
-  chmode: function (el) { S.ch.mode = el.getAttribute('data-v'); save(); render(); },
+  chmode: function (el) { S.ch.mode = el.getAttribute('data-v'); save(); redraw(); },
   chser: function (el) {
     var k = el.getAttribute('data-k'), i = S.ch.on.indexOf(k);
     if (i < 0) S.ch.on.push(k); else S.ch.on.splice(i, 1);
-    save(); render();
+    save(); redraw();
   },
-  tog: function (el) { var k = el.getAttribute('data-k'); V.open[k] = !V.open[k]; V.just = V.open[k] ? k : null; render(); V.just = null; },
-  'retry-day': function () { Object.keys(M.days).forEach(function (k) { if (M.days[k].err) delete M.days[k]; }); render(); },
+  tog: function (el) { var k = el.getAttribute('data-k'); V.open[k] = !V.open[k]; V.just = V.open[k] ? k : null; redraw(); V.just = null; },
+  'retry-day': function () { Object.keys(M.days).forEach(function (k) { if (M.days[k].err) delete M.days[k]; }); redraw(); },
   'retry-prev': function () { Object.keys(M.prev).forEach(function (k) { if (M.prev[k].err) delete M.prev[k]; }); render(); },
   'retry-reg': function () { Object.keys(M.regs).forEach(function (k) { if (M.regs[k].err) delete M.regs[k]; }); render(); },
   hour: function (el) {
@@ -2993,7 +3051,7 @@ var ACT = {
   pick: function (el) { var r = V.results && V.results[+el.getAttribute('data-i')]; if (r) addPlace(r); },
   geo: function () { useHere(); },
   sel: function (el) { S.sel = el.getAttribute('data-id'); S.cmpOn = false; save(); V.edit = false; setTab('oggi'); refreshVisible(); },
-  def: function (el) { var p = byId(el.getAttribute('data-id')); if (!p) return; S.def = p.id; save(); render(); toast(p.name + ' si aprirà all\'avvio.'); },
+  def: function (el) { var p = byId(el.getAttribute('data-id')); if (!p) return; S.def = p.id; save(); render(); toast(S.set.start === 'geo' ? p.name + ' è il preferito. All\'avvio si apre la tua posizione.' : p.name + ' si aprirà all\'avvio.'); },
   cmp: function (el) {
     var id = el.getAttribute('data-id'), i = S.cmp.indexOf(id);
     if (i >= 0) S.cmp.splice(i, 1);
@@ -3015,7 +3073,11 @@ var ACT = {
     if (!S.places.length) { V.edit = false; V.tab = 'oggi'; V.q = ''; V.results = null; }
     save(); render();
   },
-  set: function (el) { S.set[el.getAttribute('data-k')] = el.getAttribute('data-v'); save(); applySettings(); render(); },
+  set: function (el) {
+    var k = el.getAttribute('data-k'), v = el.getAttribute('data-v'), was = S.set[k];
+    S.set[k] = v; save(); applySettings(); render();
+    if (k === 'start' && v === 'geo' && was !== 'geo') locate('set');
+  },
   export: function () { saveFile('nembo-luoghi.json', JSON.stringify({ app: 'nembo', v: 1, places: S.places.filter(function (p) { return !p.here; }), set: S.set, def: S.def || null, cmp: S.cmp }, null, 1), 'application/json'); },
   install: function () { if (M.install) { M.install.prompt(); M.install = null; render(); } },
   info: function (el) { var v = el.getAttribute('data-v'); V.tip = { id: el.getAttribute('data-i'), v: v === null ? null : +v, c: el.getAttribute('data-c') }; paintTip(); },
@@ -3099,7 +3161,12 @@ document.addEventListener('pointermove', chartPick);
 window.addEventListener('popstate', function () { route(); render(); });
 window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); M.install = e; if (V.sheet === 'imp') render(); });
 window.addEventListener('afterprint', function () { $('#print').innerHTML = ''; });
-document.addEventListener('visibilitychange', function () { if (!document.hidden) { render(); refreshVisible(); } });
+document.addEventListener('visibilitychange', function () {
+  if (document.hidden) return;
+  render(); refreshVisible();
+  /* tornando nell'app dopo un po', la posizione si cerca di nuovo */
+  if (S.set.start === 'geo' && place() && Date.now() - (M.geoAt || 0) > 10 * 6e4) locate('auto', S.sel === 'qui');
+});
 window.addEventListener('online', function () { refreshVisible(); });
 if (window.matchMedia) { var mq = matchMedia('(prefers-color-scheme: dark)'), onMq = function () { applySettings(); render(); }; if (mq.addEventListener) mq.addEventListener('change', onMq); else if (mq.addListener) mq.addListener(onMq); }
 /* Girando il telefono o allargando la finestra cambia quanti luoghi stanno affiancati */
@@ -3122,10 +3189,15 @@ setInterval(function () {
 (function () {
   applySettings(); route();
   /* all'avvio si apre il luogo con la stella, a meno che non ci sia un gruppo fissato */
-  if (byId(S.def) && !S.cmpOn) S.sel = S.def;
+  if (!S.cmpOn) {
+    if (S.set.start === 'geo' && byId('qui')) S.sel = 'qui';
+    else if (byId(S.def)) S.sel = S.def;
+  }
   if (!place()) V.sheet = null;
   render();
   refreshVisible();
+  /* posizione all'avvio: intanto si vede l'ultima nota, poi si aggiorna */
+  if (S.set.start === 'geo' && place()) locate('auto', true);
   /* splash: resta finché non si tocca (si può togliere dalle Impostazioni) */
   var sp = $('#splash');
   if (sp) {
