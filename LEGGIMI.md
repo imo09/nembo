@@ -1,4 +1,4 @@
-# nembo 1.4.0
+# nembo 1.5.0
 
 Web app meteo di **nautargo**: previsioni, tempo passato dal 1940, pagella delle previsioni, registro con esportazione Excel e PDF, allerte della Protezione Civile.
 
@@ -22,6 +22,14 @@ Non servono chiavi, account o server: l'app chiama direttamente i servizi aperti
 - GeoNames (CC BY 4.0) per la ricerca, OpenStreetMap per il nome della posizione
 
 Caratteri (SIL Open Font License 1.1): Nunito, incluso nella pagina; Alegreya e Alegreya Sans, Jost, Chakra Petch nella cartella `fonts`, con la licenza.
+
+## Novità della 1.5.0
+
+- Il giorno: icone accanto a minima e massima, pioggia e raffica massima
+- Il giorno: cambiando grafici, dati o ora scelta il foglio non rientra più dal basso, si aggiorna sul posto
+- Luoghi, "All'avvio apri": il luogo preferito (quello con la stella) oppure la propria posizione, cercata di nuovo a ogni apertura
+- Oggi sul telefono: i valori sotto la temperatura e la riga di domani restano su una riga sola
+- Prossime ore e prossimi 14 giorni: colonne tutte uguali, senza evidenziare la prima
 
 ## Novità della 1.4.0
 

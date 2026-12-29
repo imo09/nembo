@@ -1,5 +1,5 @@
 /* nembo: la pagina resta disponibile anche senza rete; i dati meteo passano sempre dalla rete. */
-const CACHE = 'nembo-1.4.0';
+const CACHE = 'nembo-1.5.0';
 const SHELL = ['./', 'manifest.webmanifest', 'icons/favicon.svg', 'icons/icon-192.png'];
 /* I caratteri dei temi: se uno non arriva, l'installazione va avanti lo stesso */
 const FONTS = ['nautica-500', 'nautica-700', 'nautica-800', 'nautica-titoli', 'manifesto', 'strumento-500', 'strumento-600', 'strumento-700'].map(f => 'fonts/' + f + '.woff2');

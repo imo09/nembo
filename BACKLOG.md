@@ -4,7 +4,7 @@ Idee da discutere prima di realizzarle. Nessuna è ancora approvata.
 
 Stato: **da discutere**, **approvata**, **in corso**, **fatta** (con la versione), **scartata** (con il motivo). Le sigle non cambiano e non si riusano: le voci nuove prendono il numero successivo.
 
-Aggiornato alla versione 1.4.0.
+Aggiornato alla versione 1.5.0.
 
 ## Personalizzazione
 
